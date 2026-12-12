@@ -1,0 +1,6 @@
+.env
+*.pem
+*.key
+.aws/
+__pycache__/
+.venv/
