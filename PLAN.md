@@ -27,12 +27,12 @@ When a service goes down, I want to know before a user tells me, and I want to s
 ## Tech decisions (I choose, then write them down)
 | Decision | Options | My choice |
 |---|---|---|
-| Language for the checker | Python (I know it) | |
-| HTTP library | requests or httpx | |
-| Metrics library | prometheus_client | |
-| Config format | YAML (I used it already) | |
-| Alerting | Alertmanager to Discord, or Grafana alerting | |
-| Tests | pytest, with the network faked | |
+| Language for the checker | Python (I know it) | Python |
+| HTTP library | requests or httpx | requests (simple, easy `timeout=`) |
+| Metrics library | prometheus_client | prometheus_client (the standard Python library) |
+| Config format | YAML (I used it already) | YAML (`yaml.safe_load`, as in my other project) |
+| Alerting | Alertmanager to Discord, or Grafana alerting | Alertmanager to Discord (alert rules as code) |
+| Tests | pytest, with the network faked | pytest, with the network faked (real sites are slow and flaky) |
 
 ## Milestones
 | # | Milestone | Done when |
