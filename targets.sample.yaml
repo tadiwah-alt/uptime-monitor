@@ -1,0 +1,8 @@
+# Sample targets for the uptime monitor (example sites only)
+- name: example-site
+  url: https://example.com
+  interval_seconds: 60
+
+- name: local-test-container
+  url: http://localhost:8080
+  interval_seconds: 60
