@@ -20,3 +20,8 @@ def test_missing_url_is_reported():
 def test_interval_below_30_seconds_is_reported():
     target = {"name": "site", "url": "https://example.com", "interval_seconds": 5}
     assert "interval_seconds" in problems_with(target)
+
+
+def test_missing_interval_is_reported():
+    target = {"name": "site", "url": "https://example.com"}
+    assert "interval_seconds" in problems_with(target)
